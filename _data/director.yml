@@ -4,6 +4,7 @@ research:
     topics:
       - name: Visual Analytics for and with AI
         papers:
+          - { id: decode, label: TVCG 27 }
           - { id: uds, label: EMNLP 26 }
           - { id: hypocketuner, label: CHI 26 }
           - { id: unlearncomparator, label: TVCG 26 }
@@ -21,6 +22,7 @@ research:
     topics:
       - name: Reliability and Stability of Dimensionality Reduction
         papers:
+          - { id: drperturbation, label: TVCG 27 }
           - { id: ghostumap2, label: VIS 25 }
           - { id: steadiness, label: VIS 21 }
       - name: Visualization for Dimensionality Reduction
